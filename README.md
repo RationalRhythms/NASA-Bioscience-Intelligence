@@ -1,4 +1,4 @@
-# NASA-Bioscience-Intelligence
+# NASA-Bioscience-Research-Partner
 This platform transforms NASA's space biology research into an interactive intelligence system for the space science community. The solution addresses the challenge of making complex bioscience research accessible and actionable for different stakeholders in space exploration.
 
 **Core Components**
