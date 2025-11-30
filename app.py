@@ -18,7 +18,7 @@ import io
 import base64
 
 st.set_page_config(
-    page_title="NASA Bioscience Intelligence",
+    page_title="NASA Bioscience Research Partner",
     page_icon="🚀",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -296,7 +296,7 @@ def show_about():
     st.header("NASA Space Apps Challenge 2025")
 
     st.markdown("""
-    ## Bioscience Intelligence Platform
+    ## Bioscience Research Exploration Platform
 
     **Transforming NASA Space Biology publications into actionable mission insights**
 
@@ -340,7 +340,7 @@ def show_about():
     """)
 
 def main():
-    st.title("🚀 NASA Bioscience Intelligence Platform")
+    st.title("🚀 NASA Bioscience Research Partner")
     st.markdown("**AI-powered exploration of NASA bioscience research**")
 
     if not precomputed.get('publications'):
